@@ -26,3 +26,17 @@ obj/
 pkg/
 release/wi-kubernetes-manifests.yaml
 vendor/
+
+# DevSecOps project - local AWS configuration
+eks-secrets-read-policy.json
+frontend-trust-policy.json
+irsa-test.yaml
+eks describe-cluster *
+
+# Local security scan reports
+*-scan.json
+src/frontend/final-trivy-report.txt
+
+# Dependency backups
+src/frontend/go.mod.backup
+src/frontend/go.sum.backup

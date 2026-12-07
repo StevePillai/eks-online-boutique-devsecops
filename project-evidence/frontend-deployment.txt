@@ -1,0 +1,2 @@
+NAME       READY   UP-TO-DATE   AVAILABLE   AGE    CONTAINERS   IMAGES                                                                                       SELECTOR
+frontend   1/1     1            1           3h5m   server       YOUR_AWS_ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/online-boutique:frontend-grpc-1.83.2-secfix1   app=frontend

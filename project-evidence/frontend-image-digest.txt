@@ -1,0 +1,1 @@
+YOUR_AWS_ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/online-boutique@sha256:633d73edf7f8c311d9dffda503d8deb05a782090d53e38747fd678df52841ed3
